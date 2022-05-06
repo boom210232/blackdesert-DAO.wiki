@@ -13,10 +13,11 @@ This service is made for simulating the market in the black desert market. The m
 | 401| Unauthorized| Indicates that the request requires user authentication information. User must do authentication and inform again.|
 | 403| Forbidden| The User Authentication can't use for access the exist data.|
 | 404| Not found |The server can't find the requested resource.|  
-| 500| Internal Server Error| Server error (e.g. server down. ) |                 
-REST APIs use the Status-Line part of an HTTP response message **But not all respond from HTTP are use all.**
+| 500| Internal Server Error| Server error (e.g. server down. ) |              
+      
+REST APIs use the Status-Line part of an HTTP response message. **But not all respond from HTTP are use all.**             
 Src:          
-[HTTP status code](https://restfulapi.net/http-status-codes/)
+[HTTP status code](https://restfulapi.net/http-status-codes/)            
 [Example from swagger.io](https://swagger.io/docs/specification/describing-responses/)
 
 ## Authentication. 
