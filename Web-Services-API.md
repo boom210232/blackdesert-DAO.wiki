@@ -7,7 +7,7 @@ This service is made for simulating the market in the black desert market. The m
 ## Common response status codes      
 
 | Status Code  | Keyword    | Description  |
-|-----------|-------------|-------------|
+|-----------|-------------|------------------------------------------------------------------------------|
 | demo001     | Tester001    ||
 | demo002     | Tester002    | |       
 
