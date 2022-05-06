@@ -27,4 +27,38 @@ Src: [Souce for common components](https://www.ibm.com/docs/en/secure-proxy/3.4.
 
 ## HTTP method
 
-Example request.
+Example request. (Just for example tried to model from swagger.io)     
+- `GET item-detail/{userID}`
+
+Curl     
+```
+curl -X 'GET' \
+  'https://- OpenAPI something like swagger.io -/v1/item-detail/2' \
+  -H 'accept: application/json'
+```     
+Request URL.        
+`https://- OpenAPI something like swagger.io -/v1/item-detail/2'`          
+Server response      
+Code: `200`       
+
+Respond body          
+```
+{
+    user_id: 2,        
+    username: 'livernoob',   
+    buy_id: 27,     
+}
+```          
+
+Response headers        
+```
+access-control-allow-headers: Content-Type,api_key,Authorization 
+access-control-allow-methods: GET,POST,DELETE,PUT 
+access-control-allow-origin: * 
+content-type: application/json 
+date: Fri,06 May 2022 19:26:54 GMT 
+server: Jetty(9.2.9.v20150224)
+``` 
+
+
+
