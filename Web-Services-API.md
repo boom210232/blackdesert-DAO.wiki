@@ -25,10 +25,13 @@ Src:
 
 Src: [Souce for common components](https://www.ibm.com/docs/en/secure-proxy/3.4.3?topic=apis-rest-api-request-headers)
 
-## HTTP method
+## HTTP method      
 
 Example request. 
 - `GET item-list/{ID}`
+        
+Description          
+For searching user detail and item that player interested by using user id for searching/fetching.         
 
 Curl     
 ```
