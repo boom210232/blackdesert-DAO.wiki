@@ -31,7 +31,8 @@ Src: [Souce for common components](https://www.ibm.com/docs/en/secure-proxy/3.4.
 
 ## HTTP method      
 
-Example request. 
+Example request.        
+### Get market interested by using user id.
 - `GET item-list/{ID}`
         
 Description          
@@ -65,7 +66,10 @@ content-length: 63
  content-type: application/json       
  date: Fri,06 May 2022 20:30:03 GMT       
  server: uvicorn        
-``` 
+```     
 
+### Add new user in the market
+I use the picture of how to use FastAPI here also.         
 
+<img width="732" alt="Screen Shot 2565-05-07 at 17 05 57" src="https://user-images.githubusercontent.com/73125941/167249681-9b1af19c-70aa-4cbd-bb36-efad36647272.png">       
 
