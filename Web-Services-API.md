@@ -73,3 +73,7 @@ I use the picture of how to use FastAPI here also.
 
 <img width="732" alt="Screen Shot 2565-05-07 at 17 05 57" src="https://user-images.githubusercontent.com/73125941/167249681-9b1af19c-70aa-4cbd-bb36-efad36647272.png">       
 
+### Delete item from the item_detail table.
+
+<img width="1283" alt="Screen Shot 2565-05-07 at 18 04 29" src="https://user-images.githubusercontent.com/73125941/167251609-5e3eda69-e2e3-4ead-bba2-ea438fe8c271.png">
+
